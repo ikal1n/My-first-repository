@@ -1,4 +1,4 @@
-# My-first-repository
+# My Awesome Project
 
 ## My Project Plan
 

@@ -1,4 +1,4 @@
-# My-first-repository
+# My Super Project
 
 ## My Project Plan
 
